@@ -1,5 +1,5 @@
 using UnityEngine;
-using UnityEngine.AI; // Обязательно для навигации
+using UnityEngine.AI;
 
 public class EnemyAI : MonoBehaviour
 {
@@ -9,8 +9,7 @@ public class EnemyAI : MonoBehaviour
     void Start()
     {
         agent = GetComponent<NavMeshAgent>();
-        
-        // Настройки для 2D, чтобы враг не "вставал" вертикально
+
         agent.updateRotation = false;
         agent.updateUpAxis = false;
 
@@ -22,7 +21,6 @@ public class EnemyAI : MonoBehaviour
     {
         if (player != null && agent.enabled)
         {
-            // Указываем цель для навигации
             agent.SetDestination(player.position);
         }
     }
