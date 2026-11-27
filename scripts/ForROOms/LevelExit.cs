@@ -1,6 +1,6 @@
 using UnityEngine;
 
-namespace Assignment8 // Добавляем эту строку
+namespace Assignment8
 {
     public class LevelExit : MonoBehaviour
     {
@@ -15,4 +15,4 @@ namespace Assignment8 // Добавляем эту строку
             }
         }
     }
-} // И закрывающую скобку в конце
+}
